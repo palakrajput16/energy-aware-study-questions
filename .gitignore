@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.joblib
+.env
+.DS_Store
+venv/
+.venv/
+# scratch runs (the published pilot results in results/pilot ARE tracked)
+results/test/
+results/smoke/
+results/full/
+data/

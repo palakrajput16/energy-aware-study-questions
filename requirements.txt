@@ -1,0 +1,14 @@
+# Core (Colab already has torch; the others you install with pip)
+transformers>=4.44
+accelerate
+bitsandbytes
+datasets
+nvidia-ml-py
+codecarbon
+# Router + analysis
+scikit-learn
+sentence-transformers
+pandas
+numpy
+matplotlib
+joblib

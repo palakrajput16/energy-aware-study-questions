@@ -1,0 +1,8 @@
+{
+  "features": "tfidf",
+  "n_folds": 5,
+  "oof_auc": 0.5778860004115509,
+  "router_latency_s": 0.003613332599999808,
+  "router_overhead_j": 0.10839997799999423,
+  "assumed_router_power_w": 30.0
+}

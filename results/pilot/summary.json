@@ -1,0 +1,60 @@
+{
+  "n_questions": 300,
+  "energy_basis": "gross",
+  "always_small": {
+    "accuracy": 0.67,
+    "energy_j": 212.6047266666667
+  },
+  "always_large": {
+    "accuracy": 0.82,
+    "energy_j": 333.88511
+  },
+  "oracle": {
+    "accuracy": 0.8733333333333333,
+    "energy_j": 241.06517666666667
+  },
+  "task_type_rule": {
+    "accuracy": 0.7433333333333333,
+    "energy_j": 324.7900333333334,
+    "share_large": 0.3333333333333333
+  },
+  "short_answer_to_large_rule": {
+    "accuracy": 0.7466666666666667,
+    "energy_j": 221.69980333333336,
+    "share_large": 0.6666666666666666,
+    "saving_vs_large_pct": 33.59997295676547,
+    "saving_ci95_pct": [
+      30.57043570800992,
+      36.35716436279911
+    ],
+    "accuracy_delta_pp_vs_small": 7.666666666666666,
+    "accuracy_delta_vs_small_ci95_pp": [
+      3.3333333333333326,
+      12.0
+    ],
+    "accuracy_delta_pp_vs_large": -7.333333333333325,
+    "accuracy_delta_vs_large_ci95_pp": [
+      -10.999999999999998,
+      -4.0000000000000036
+    ],
+    "extra_energy_vs_small_j": 9.095076666666671
+  },
+  "chosen_threshold": 0.355,
+  "tolerance_pp": 2.0,
+  "routed": {
+    "accuracy": 0.8,
+    "energy_j": 317.8476966446666,
+    "share_sent_to_large": 0.7933333333333333,
+    "saving_vs_large_pct": 4.80327300469715,
+    "saving_ci95_pct": [
+      2.200126942258616,
+      7.903163747133576
+    ],
+    "accuracy_delta_pp_vs_large": -1.9999999999999907,
+    "accuracy_delta_ci95_pp": [
+      -4.333333333333334,
+      0.0
+    ]
+  },
+  "note": "Threshold was chosen on the same data it is evaluated on, so the saving is optimistic. In the full study, choose the threshold on one split and report results on a separate held-out split."
+}

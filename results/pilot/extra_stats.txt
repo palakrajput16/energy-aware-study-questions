@@ -1,0 +1,37 @@
+Energy basis: gross   questions: 300
+
+1) Accuracy with 95% Wilson intervals, and the paired difference (large minus small)
+  gsm8k  small 0.68 [0.58,0.76]  large 0.90 [0.83,0.94]  diff +21.9 pp [+12.0,+32.0]  small-only right 3, large-only right 25, McNemar chi2 15.8
+  arc    small 0.73 [0.64,0.81]  large 0.93 [0.86,0.97]  diff +20.0 pp [+12.0,+29.0]  small-only right 2, large-only right 22, McNemar chi2 15.0
+  mmlu   small 0.60 [0.50,0.69]  large 0.63 [0.53,0.72]  diff +2.9 pp [-7.0,+13.0]  small-only right 11, large-only right 14, McNemar chi2 0.2
+
+2) Share of the large model's energy by dataset
+  gsm8k: 95.7%   arc: 2.1%   mmlu: 2.2%
+
+3) Policies (accuracy %, energy J per question, 95% bootstrap intervals)
+  always small                                                   acc  67.0 [61.7,72.3]   energy  212.6 [178.8,248.6] J   to large  0.0%
+  always large                                                   acc  82.0 [77.7,86.0]   energy  333.9 [281.3,388.3] J   to large 100.0%
+  short answers to large, long reasoning to small (EXPLORATORY)  acc  74.7 [69.7,79.3]   energy  221.7 [189.0,256.1] J   to large 66.7%
+  long reasoning to large, short answers to small                acc  74.3 [69.3,79.3]   energy  324.8 [271.7,378.5] J   to large 33.3%
+  trained router (threshold 0.35)                                acc  80.0 [75.3,84.3]   energy  317.7 [267.4,370.1] J   to large 79.3%
+
+4) Router versus random routing at the same share (paired bootstrap, accuracy points)
+  router minus random: +1.1 pp  95% [-0.8, +3.1]
+
+5) Exploratory rule versus the two fixed baselines (paired bootstrap)
+  saving vs always-large (%)       +33.6  95% [+30.5, +36.5]
+  accuracy vs always-small (pp)    +7.7  95% [+3.3, +12.3]
+  accuracy vs always-large (pp)    -7.3  95% [-11.0, -4.0]
+  NOTE: this rule was suggested by looking at the pilot data. Treat it as exploratory.
+
+6) GSM8K token cap (320 tokens): truncated answers count as wrong
+  small: 12 of 100 hit the cap; accuracy 0.68 overall, 0.73 on answers that finished
+  large: 5 of 100 hit the cap; accuracy 0.90 overall, 0.95 on answers that finished
+
+7) Energy per generated token on GSM8K (gross joules, straight-line fit)
+  small: 2.65 J per token (intercept -5 J), R squared 0.978
+  large: 4.72 J per token (intercept -0 J), R squared 0.996
+
+8) Idle power values recorded per row (watts). They vary by session, so net energy is less stable than gross.
+  small: {29.0: 200, 25.0: 93, 30.6: 7}
+  large: {32.3: 200, 27.4: 93, 31.0: 7}

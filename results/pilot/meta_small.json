@@ -1,0 +1,9 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "which": "small",
+  "quantized_4bit": false,
+  "energy_method": "nvml_gpu_counter",
+  "idle_power_w": 28.980439713033906,
+  "torch": "2.11.0+cu130",
+  "gpu": "Tesla T4"
+}
